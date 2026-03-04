@@ -1,0 +1,32 @@
+# Java / Maven
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Datos binarios (si no quieres subir .bin, descomenta la siguiente línea)
+datos/*.bin
+
+# Javadoc output
+target/site/
+target/docs/
+
+# Other
+*.swp
+
