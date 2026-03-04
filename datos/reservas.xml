@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<reservas>
+    <reserva>
+        <id>r1</id>
+        <idSocio>1111</idSocio>
+        <idPista>1</idPista>
+        <fecha>2025-10-20</fecha>
+        <horaInicio>23:00</horaInicio>
+        <duracionMin>60</duracionMin>
+        <precio>0.0</precio>
+    </reserva>
+</reservas>

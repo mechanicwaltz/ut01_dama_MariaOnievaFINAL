@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<socios>
+    <socio>
+        <id>1111</id>
+        <dni>1234567</dni>
+        <nombre>Maria</nombre>
+        <apellidos>Onieva</apellidos>
+        <telefono/>
+        <email>hola@hola.com</email>
+    </socio>
+</socios>

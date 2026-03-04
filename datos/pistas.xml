@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<pistas>
+    <pista>
+        <id>1</id>
+        <deporte>Hockey</deporte>
+        <descripcion>hola</descripcion>
+        <disponible>true</disponible>
+    </pista>
+    <pista>
+        <id>pista1</id>
+        <deporte>Futbol</deporte>
+        <descripcion/>
+        <disponible>true</disponible>
+    </pista>
+    <pista>
+        <id>p2</id>
+        <deporte>Hockey</deporte>
+        <descripcion/>
+        <disponible>false</disponible>
+    </pista>
+</pistas>
